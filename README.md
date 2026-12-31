@@ -1,7 +1,7 @@
 <div align="center">
 
 # <i>ADHWAIDE KRISHNA!</i>
-~~Impossible~~ **Possible**
+~~Impossible~~ **Pretty Easy**
 
 AI/ML ENGINEER
 
