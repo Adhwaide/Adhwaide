@@ -3,7 +3,9 @@
 # <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=500&lines=AI%2FML+Engineer;Computer+Vision+Developer;Generative+AI+Enthusiast)](https://git.io/typing-svg)
+</div>
+<div>
+AI/ML ENGINEER
 
 > Computer Vision | Generative AI | Large Language Models | Intelligent Systems
 Building intelligent applications that connect AI research with real-world solutions.
