@@ -7,15 +7,17 @@
   
 ~~Impossible~~ **Pretty Easy** </div>
 
-<div align="center">
+AI/ML ENGINEER
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&height=80&lines=AI%2FML+Engineer;Computer+Vision+Developer;Generative+AI+%26+LLM+Engineer;Building+Intelligent+Systems;Turning+Ideas+Into+Real-World+Solutions)](https://git.io/typing-svg)
-</div>
+Computer Vision | Generative AI | Large Language Models | Intelligent Systems
+
+Building intelligent applications that connect AI research with real-world solutions.
 
 <br/>
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/LLMs-00897B?style=for-the-badge" />
 
+</div>
 
 <ins> FEATURED PROJECTS </ins>
 
