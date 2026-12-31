@@ -2,8 +2,7 @@
 
 # <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
-</div>
-<div align="center">
+
 AI/ML ENGINEER
 
 > Computer Vision | Generative AI | Large Language Models | Intelligent Systems
@@ -65,19 +64,19 @@ I enjoy working across the development lifecycle, from system architecture and b
 
 **AREAS OF FOCUS**
 
-Artificial Intelligence and Machine Learning
+Artificial Intelligence and Machine Learning \|
 
-Large Language Models and Generative AI
+Large Language Models and Generative AI \|
 
-Retrieval-Augmented Generation (RAG)
+Retrieval-Augmented Generation (RAG) \|
 
-Computer Vision and Object Detection
+Computer Vision and Object Detection \|
 
-AI Agents and Intelligent Automation
+AI Agents and Intelligent Automation \|
 
-Knowledge Graphs and Information Retrieval
+Knowledge Graphs and Information Retrieval \|
 
-Robotics and Autonomous Systems
+Robotics and Autonomous Systems \|
 
 <ins> **TECHNICAL EXPERTISE** </ins>
 
