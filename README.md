@@ -3,8 +3,6 @@
 # <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
 
-</div>
-<div>
 AI/ML ENGINEER
 
 > Computer Vision | Generative AI | Large Language Models | Intelligent Systems
