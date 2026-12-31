@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # Hey, I'm Adhwaide 👋
@@ -117,4 +116,3 @@ An event-driven financial intelligence system designed to connect real-world eve
 **Turning ideas into intelligent systems.**
 
 </div>
-```
