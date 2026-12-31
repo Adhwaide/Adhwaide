@@ -54,7 +54,7 @@ TypeScript · Python · Knowledge Graphs · AI
 </tr>
 </table>
 
-PROFESSIONAL PROFILE
+<ins> **PROFESSIONAL PROFILE** </ins>
 
 AI & Machine Learning graduate focused on designing and developing intelligent software systems.
 
@@ -62,7 +62,7 @@ My work and interests span multiple areas of applied AI, from computer vision an
 
 I enjoy working across the development lifecycle, from system architecture and backend development to AI integration and practical implementation.
 
-Areas of Focus
+**AREAS OF FOCUS**
 
 Artificial Intelligence and Machine Learning
 
@@ -78,21 +78,21 @@ Knowledge Graphs and Information Retrieval
 
 Robotics and Autonomous Systems
 
-TECHNICAL EXPERTISE
+<ins> **TECHNICAL EXPERTISE** </ins>
 
-Programming Languages
+**Programming Languages**
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" />
 </p>
 
-Frameworks and Development
+**Frameworks and Development**
 
 <p>
 <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" />
 </p>
 
-AI and Machine Learning
+**AI and Machine Learning**
 
 <p>
 <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=scikitlearn&logoColor=white" />
@@ -152,5 +152,7 @@ GITHUB STATISTICS
 ENGINEERING INTELLIGENCE INTO REAL-WORLD APPLICATIONS
 
 Always building. Always learning. Always improving.
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=500&lines=AI%2FML+Engineer;Computer+Vision+Developer;Generative+AI+Enthusiast)](https://git.io/typing-svg)
 
 </div>
