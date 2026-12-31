@@ -1,11 +1,10 @@
 <div align="center">
 
-# ADHWAIDE KRISHNA
+# ADHWAIDE KRISHNA!
 
 AI/ML ENGINEER
 
 Computer Vision | Generative AI | Large Language Models | Intelligent Systems
-
 Building intelligent applications that connect AI research with real-world solutions.
 
 <br/>
