@@ -1,4 +1,5 @@
-\<div align="center">
+```markdown
+<div align="center">
 
 # Hey, I'm Adhwaide 👋
 
@@ -6,11 +7,11 @@
 
 Building intelligent systems that solve real-world problems.
 
-\<br/>
+<br/>
 
 **Exploring the intersection of Artificial Intelligence, Machine Learning and Robotics.**
 
-\</div>
+</div>
 
 ---
 
@@ -33,30 +34,34 @@ My interests revolve around developing systems that can perceive, reason, learn 
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css,sql](https://skillicons.dev/icons?i=python,js,ts,html,css,sql)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" />
+</p>
 
 ### Frameworks & Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=django,fastapi,react,nodejs,sqlite,git,github](https://skillicons.dev/icons?i=django,fastapi,react,nodejs,sqlite,git,github)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" />
+</p>
 
 ### AI & Machine Learning
 
-\<p>
-\<img src="[https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Computer%20Vision-0066CC?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/Computer%20Vision-0066CC?style=for-the-badge\&logo=opencv\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/RAG-00897B?style=for-the-badge](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/YOLO-111111?style=for-the-badge](https://img.shields.io/badge/YOLO-111111?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=for-the-badge](https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=for-the-badge)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Computer%20Vision-0066CC?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=for-the-badge" />
+</p>
 
 ### Tools & Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=vscode,linux,windows,docker,opencv,postgres](https://skillicons.dev/icons?i=vscode,linux,windows,docker,opencv,postgres)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,linux,windows,opencv" />
+</p>
 
 ---
 
@@ -95,16 +100,21 @@ An event-driven financial intelligence system designed to connect real-world eve
 
 ## 📊 GitHub Activity
 
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Building. Experimenting. Learning. Repeating.
 
 **Turning ideas into intelligent systems.**
 
-\</div>
+</div>
+```
