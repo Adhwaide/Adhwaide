@@ -1,11 +1,11 @@
 <div align="center">
 
-# <u>ADHWAIDE KRISHNA!</u>
+<i># ADHWAIDE KRISHNA!</i>
 
 AI/ML ENGINEER
 
-<div align="center"> Computer Vision | Generative AI | Large Language Models | Intelligent Systems
-Building intelligent applications that connect AI research with real-world solutions. </div>
+align="center"> Computer Vision | Generative AI | Large Language Models | Intelligent Systems
+Building intelligent applications that connect AI research with real-world solutions.
 
 <br/>
 
