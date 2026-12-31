@@ -13,7 +13,7 @@ Building intelligent applications that connect AI research with real-world solut
 
 </div>
 
-<U>FEATURED PROJECTS</U>
+<u>FEATURED PROJECTS</u>
 
 <table>
 <tr>
