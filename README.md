@@ -3,7 +3,7 @@
 # <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
 
-AI/ML ENGINEER
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=500&lines=AI%2FML+Engineer;Computer+Vision+Developer;Generative+AI+Enthusiast)](https://git.io/typing-svg)
 
 > Computer Vision | Generative AI | Large Language Models | Intelligent Systems
 Building intelligent applications that connect AI research with real-world solutions.
@@ -153,6 +153,4 @@ ENGINEERING INTELLIGENCE INTO REAL-WORLD APPLICATIONS
 
 Always building. Always learning. Always improving.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=500&lines=AI%2FML+Engineer;Computer+Vision+Developer;Generative+AI+Enthusiast)](https://git.io/typing-svg)
-![Snake animation](https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-contribution-grid-snake.svg)
 </div>
