@@ -3,9 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=200&section=header&text=ADHWAIDE%20Krishna!&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=60&animation=fadeIn" />
 
 </div>
-<div align="center">
 
-# <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
 
 AI/ML ENGINEER
