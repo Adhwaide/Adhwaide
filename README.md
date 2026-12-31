@@ -1,5 +1,10 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=200&section=header&text=ADHWAIDE&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=60&animation=fadeIn" />
+
+</div>
+<div align="center">
+
 # <i>ADHWAIDE KRISHNA!</i>
 ~~Impossible~~ **Pretty Easy**
 
@@ -64,19 +69,19 @@ I enjoy working across the development lifecycle, from system architecture and b
 
 **AREAS OF FOCUS**
 
-Artificial Intelligence and Machine Learning \|
+Artificial Intelligence and Machine Learning 
 
-Large Language Models and Generative AI \|
+Large Language Models and Generative AI 
 
-Retrieval-Augmented Generation (RAG) \|
+Retrieval-Augmented Generation (RAG) 
 
-Computer Vision and Object Detection \|
+Computer Vision and Object Detection 
 
-AI Agents and Intelligent Automation \|
+AI Agents and Intelligent Automation 
 
-Knowledge Graphs and Information Retrieval \|
+Knowledge Graphs and Information Retrieval 
 
-Robotics and Autonomous Systems \|
+Robotics and Autonomous Systems 
 
 <ins> **TECHNICAL EXPERTISE** </ins>
 
