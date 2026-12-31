@@ -14,7 +14,7 @@ Building intelligent applications that connect AI research with real-world solut
 
 </div>
 
-<u>FEATURED PROJECTS</u>
+<ins> FEATURED PROJECTS </ins>
 
 <table>
 <tr>
