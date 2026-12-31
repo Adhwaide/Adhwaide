@@ -1,6 +1,6 @@
 <div align="center">
 
-<i># ADHWAIDE KRISHNA!</i>
+# <i>ADHWAIDE KRISHNA!</i>
 
 AI/ML ENGINEER
 
