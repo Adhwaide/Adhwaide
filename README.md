@@ -134,7 +134,6 @@ I enjoy working across the development lifecycle, from system architecture and b
 \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
 
 \</div>
-
 ---
 
 \<div align="center">
