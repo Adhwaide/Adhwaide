@@ -1,118 +1,146 @@
-<div align="center">
+\<div align="center">
 
-# Hey, I'm Adhwaide 👋
+# ADHWAIDE KRISHNA
 
-### AI/ML Engineer | Computer Vision | Generative AI | LLMs
+### AI/ML ENGINEER
 
-Building intelligent systems that solve real-world problems.
+**Computer Vision | Generative AI | Large Language Models | Intelligent Systems**
 
-<br/>
+Building intelligent applications that connect AI research with real-world solutions.
 
-**Exploring the intersection of Artificial Intelligence, Machine Learning and Robotics.**
+\<br/>
 
-</div>
+\<img src="[https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge](https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/LLMs-00897B?style=for-the-badge](https://img.shields.io/badge/LLMs-00897B?style=for-the-badge)" />
 
----
-
-## 👨‍💻 About Me
-
-I'm an AI & Machine Learning graduate passionate about building intelligent applications and practical AI-powered systems.
-
-My interests revolve around developing systems that can perceive, reason, learn and interact with the real world.
-
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Robotics.
-- 🧠 Building applications using LLMs, RAG and AI Agents.
-- 👁️ Exploring Computer Vision and intelligent vision-based systems.
-- 🔗 Interested in Knowledge Graphs and AI system architecture.
-- 🛠️ Focused on turning ideas into functional, real-world applications.
-- 🌱 Continuously learning and experimenting with emerging technologies.
+\</div>
 
 ---
 
-## ⚡ Technical Skills
+## FEATURED PROJECTS
+
+\<table>
+\<tr>
+\<td width="33%" valign="top">
+
+### Digital Immortality Platform
+
+AI-powered digital identity and memory system designed to preserve personal knowledge and conversational context.
+
+**Core Technologies**
+
+Python · FastAPI · React · LLMs · Vector Memory
+
+\</td>
+\<td width="33%" valign="top">
+
+### V1B3
+
+Intelligent computer vision system integrating real-time object detection, persistent memory and visualisation.
+
+**Core Technologies**
+
+Python · YOLOv8 · FastAPI · SQLite · Computer Vision
+
+\</td>
+\<td width="33%" valign="top">
+
+### CatalystAI
+
+Event-driven financial intelligence system connecting real-world events with companies and sectors through causal knowledge graphs.
+
+**Core Technologies**
+
+TypeScript · Python · Knowledge Graphs · AI
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## PROFESSIONAL PROFILE
+
+AI & Machine Learning graduate focused on designing and developing intelligent software systems.
+
+My work and interests span multiple areas of applied AI, from computer vision and language models to knowledge-driven systems and autonomous technologies.
+
+I enjoy working across the development lifecycle, from system architecture and backend development to AI integration and practical implementation.
+
+**Areas of Focus**
+
+- Artificial Intelligence and Machine Learning
+- Large Language Models and Generative AI
+- Retrieval-Augmented Generation (RAG)
+- Computer Vision and Object Detection
+- AI Agents and Intelligent Automation
+- Knowledge Graphs and Information Retrieval
+- Robotics and Autonomous Systems
+
+---
+
+## TECHNICAL EXPERTISE
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css,sql](https://skillicons.dev/icons?i=python,js,ts,html,css,sql)" />
+\</p>
 
-### Frameworks & Development
+### Frameworks and Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github](https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github)" />
+\</p>
 
-### AI & Machine Learning
+### AI and Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Computer%20Vision-0066CC?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=for-the-badge" />
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Computer%20Vision-0066CC?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/Computer%20Vision-0066CC?style=flat-square\&logo=opencv\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/YOLOv8-111111?style=flat-square](https://img.shields.io/badge/YOLOv8-111111?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square](https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/RAG-00897B?style=flat-square](https://img.shields.io/badge/RAG-00897B?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square](https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/AI%20Agents-333333?style=flat-square](https://img.shields.io/badge/AI%20Agents-333333?style=flat-square)" />
+\</p>
 
-### Tools & Technologies
+### Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,linux,windows,opencv" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 01. Digital Immortality Platform
-
-**AI | LLMs | FastAPI | React | Vector Memory**
-
-An AI-powered digital identity platform designed to preserve personal knowledge, memories and conversational context through intelligent memory systems and LLM integration.
-
-### 02. V1B3 – Intelligent Vision System
-
-**Computer Vision | YOLOv8 | Python | FastAPI | SQLite**
-
-A computer vision-based intelligent system integrating real-time object detection, persistent memory and visualisation to explore how AI systems can perceive and interact with their surroundings.
-
-### 03. CatalystAI – Financial Intelligence
-
-**AI | Knowledge Graphs | Python | TypeScript**
-
-An event-driven financial intelligence system designed to connect real-world events with companies and market sectors through causal knowledge graph relationships.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=vscode,linux,windows,opencv](https://skillicons.dev/icons?i=vscode,linux,windows,opencv)" />
+\</p>
 
 ---
 
-## 🔬 Currently Exploring
+## CURRENTLY EXPLORING
 
-- Autonomous AI Agents and Multi-Agent Systems
-- Advanced RAG Architectures
-- Computer Vision and Real-Time Intelligence
-- Robotics and Autonomous Systems
-- AI System Architecture
-- Intelligent Human-Machine Interaction
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
+| Domain              | Areas of Interest                               |
+| ------------------- | ----------------------------------------------- |
+| AI Engineering      | Agentic AI, Multi-Agent Systems                 |
+| Generative AI       | Advanced RAG, LLM Architectures                 |
+| Computer Vision     | Real-Time Vision, Visual Intelligence           |
+| Robotics            | Autonomous Systems, Human-Machine Interaction   |
+| System Architecture | Scalable AI Applications, Intelligent Workflows |
 
 ---
 
-<div align="center">
+## GITHUB STATISTICS
 
-### Building. Experimenting. Learning. Repeating.
+\<div align="center">
 
-**Turning ideas into intelligent systems.**
+\<img src="[https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Adhwaide\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="170" />
 
-</div>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ENGINEERING INTELLIGENCE INTO REAL-WORLD APPLICATIONS
+
+**Always building. Always learning. Always improving.**
+
+\</div>
