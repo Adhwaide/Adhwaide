@@ -4,7 +4,7 @@
 
 AI/ML ENGINEER
 
-align="center"> Computer Vision | Generative AI | Large Language Models | Intelligent Systems
+> Computer Vision | Generative AI | Large Language Models | Intelligent Systems
 Building intelligent applications that connect AI research with real-world solutions.
 
 <br/>
