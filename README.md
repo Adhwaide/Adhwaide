@@ -91,13 +91,12 @@ AI & Machine Learning graduate building intelligent software systems across Comp
 **AI & Machine Learning**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-  <img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square" />
-  <img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-00897B?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%20Agents-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" height="40" />
+  <img src="https://cdn.simpleicons.org/ultralytics/111111" height="40" alt="Ultralytics YOLO" />
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="40" alt="Generative AI" />
+  <img src="https://cdn.simpleicons.org/openai/412991" height="40" alt="LLMs" />
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="RAG" />
+  <img src="https://cdn.simpleicons.org/semanticweb/005A9C" height="40" alt="Knowledge Graphs" />
 </p>
 
 **Development Tools**
