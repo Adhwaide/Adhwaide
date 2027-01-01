@@ -2,6 +2,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=130&section=header&text=ADHWAIDE%20KRISHNA&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=12&descAlignY=65&animation=fadeIn" />
 
+<div align="center">
+~~Impossible~~ **Pretty Easy** </div>
+</div>
+
 ### AI/ML ENGINEER
 
 Computer Vision | Generative AI | Large Language Models | Intelligent Systems
