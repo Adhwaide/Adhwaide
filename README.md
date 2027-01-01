@@ -1,14 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=200&section=header&text=ADHWAIDE%20KRISHNA!&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=60&animation=fadeIn" />
-
-</div>
-<div align="center">
-  
-~~Impossible~~ **Pretty Easy** </div>
-</div>
-
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4D8&height=130&section=header&text=ADHWAIDE%20KRISHNA&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=12&descAlignY=65&animation=fadeIn" />
 
 ### AI/ML ENGINEER
 
@@ -16,23 +8,15 @@ Computer Vision | Generative AI | Large Language Models | Intelligent Systems
 
 Building intelligent applications that connect AI research with real-world solutions.
 
-<br/>
-
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/LLMs-00897B?style=for-the-badge" />
 
-<br/>
-
-<strong>
-  <big>Contact: <a href="mailto:adhwaidekrishna@gmail.com">adhwaidekrishna@gmail.com</a></big>
-</strong>
+**Contact:** <a href="mailto:adhwaidekrishna@gmail.com">adhwaidekrishna@gmail.com</a>
 
 </div>
 
----
-
 <div align="center">
 
-<h2>CONTRIBUTION ACTIVITY</h2>
+### CONTRIBUTION ACTIVITY
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake-dark.svg">
