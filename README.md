@@ -78,7 +78,7 @@ Core interests: AI Engineering · LLMs · RAG · Computer Vision · AI Agents ·
 
 Programming Languages
 
-<p align="left">   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" /> </p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" /> </p>
 
 Frameworks & Development
 
