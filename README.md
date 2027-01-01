@@ -9,32 +9,33 @@
 </div>
 
 <div align="center">
-AI/ML ENGINEER
 
->Computer Vision | Generative AI | Large Language Models | Intelligent Systems
+### AI/ML ENGINEER
+
+Computer Vision | Generative AI | Large Language Models | Intelligent Systems
+
 Building intelligent applications that connect AI research with real-world solutions.
 
 <br/>
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/LLMs-00897B?style=for-the-badge" />
-</div>
 
 <br/>
+
+<sub>Contact: <a href="mailto:adhwaidekrishna@gmail.com">adhwaidekrishna@gmail.com</a></sub>
+
+</div>
+
+---
 
 <div align="center">
 
 <h2>CONTRIBUTION ACTIVITY</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake-dark.svg">
-
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg">
-
-  <img alt="Contribution Snake"
-    src="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg"
-    width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg" width="100%">
 </picture>
 
 </div>
