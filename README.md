@@ -22,7 +22,9 @@ Building intelligent applications that connect AI research with real-world solut
 
 <br/>
 
-<sub>Contact: <a href="mailto:adhwaidekrishna@gmail.com">adhwaidekrishna@gmail.com</a></sub>
+<strong>
+  <big>Contact: <a href="mailto:adhwaidekrishna@gmail.com">adhwaidekrishna@gmail.com</a></big>
+</strong>
 
 </div>
 
