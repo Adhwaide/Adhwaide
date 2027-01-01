@@ -68,49 +68,65 @@ TypeScript · Python · Knowledge Graphs · AI
 </tr>
 </table>
 
-\<ins>**PROFESSIONAL PROFILE**\</ins>
+<ins>PROFESSIONAL PROFILE</ins>
 
 AI & Machine Learning graduate building intelligent software systems across Computer Vision, Generative AI and autonomous technologies.
 
-**Core interests:** AI Engineering · LLMs · RAG · Computer Vision · AI Agents · Robotics
+Core interests: AI Engineering · LLMs · RAG · Computer Vision · AI Agents · Robotics
 
-\<ins>**TECHNICAL EXPERTISE**\</ins>
+<ins>TECHNICAL EXPERTISE</ins>
 
-**Programming Languages**
+Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css,sql](https://skillicons.dev/icons?i=python,js,ts,html,css,sql)" /> \</p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" /> </p>
 
-**Frameworks & Development**
+Frameworks & Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github](https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github)" /> \</p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" /> </p>
 
-**AI & Machine Learning**
+AI & Machine Learning
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />   \<img src="[https://img.shields.io/badge/YOLOv8-111111?style=flat-square](https://img.shields.io/badge/YOLOv8-111111?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square](https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square)" />   \<img src="[https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/RAG-00897B?style=flat-square](https://img.shields.io/badge/RAG-00897B?style=flat-square)" />   \<img src="[https://img.shields.io/badge/AI%20Agents-333333?style=flat-square](https://img.shields.io/badge/AI%20Agents-333333?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square](https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square)" /> \</p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />   <img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square" />   <img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square" />   <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />   <img src="https://img.shields.io/badge/RAG-00897B?style=flat-square" />   <img src="https://img.shields.io/badge/AI%20Agents-333333?style=flat-square" />   <img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square" /> </p>
 
-**Development Tools**
+Development Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=vscode,linux,windows,git,github](https://skillicons.dev/icons?i=vscode,linux,windows,git,github)" /> \</p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=vscode,linux,windows,git,github" /> </p>
 
-\<ins>**CURRENTLY EXPLORING**\</ins>
+<ins>CURRENTLY EXPLORING</ins>
 
-| Domain              | Focus                           |
-| :------------------ | :------------------------------ |
-| AI Engineering      | Agentic AI, Multi-Agent Systems |
-| Generative AI       | Advanced RAG, LLM Architectures |
-| Computer Vision     | Real-Time Vision                |
-| Robotics            | Autonomous Systems              |
-| System Architecture | Scalable AI Applications        |
+Domain
 
-\<ins>**GITHUB STATISTICS**\</ins>
+Focus
 
-\<div align="center">
+AI Engineering
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Adhwaide\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="170" />
+Agentic AI, Multi-Agent Systems
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
+Generative AI
 
-\</div>
+Advanced RAG, LLM Architectures
+
+Computer Vision
+
+Real-Time Vision
+
+Robotics
+
+Autonomous Systems
+
+System Architecture
+
+Scalable AI Applications
+
+<ins>GITHUB STATISTICS</ins>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+
+</div>
 
 
 <div align="center">
