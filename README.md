@@ -94,7 +94,7 @@ Development Tools
 
 <ins>CURRENTLY EXPLORING</ins>
 
-<div align="center">
+<div align="left">
 
 <table>   <tr>     <td align="center"><strong>AI ENGINEERING</strong></td>     <td align="center"><strong>GENERATIVE AI</strong></td>     <td align="center"><strong>COMPUTER VISION</strong></td>   </tr>   <tr>     <td align="center">Agentic AI<br>Multi-Agent Systems</td>     <td align="center">Advanced RAG<br>LLM Architectures</td>     <td align="center">Real-Time Vision</td>   </tr>   <tr>     <td align="center"><strong>ROBOTICS</strong></td>     <td align="center"><strong>SYSTEM ARCHITECTURE</strong></td>     <td align="center"><strong>INTELLIGENT SYSTEMS</strong></td>   </tr>   <tr>     <td align="center">Autonomous Systems</td>     <td align="center">Scalable AI Applications</td>     <td align="center">AI Workflows</td>   </tr> </table>
 
