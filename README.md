@@ -104,16 +104,17 @@ Development Tools
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Adhwaide&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 
 </div>
 
+<br/>
 
 <div align="center">
 
-ENGINEERING INTELLIGENCE INTO REAL-WORLD APPLICATIONS
+**ENGINEERING INTELLIGENCE INTO REAL-WORLD APPLICATIONS**
 
 Always building. Always learning. Always improving.
 
