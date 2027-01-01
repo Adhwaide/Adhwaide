@@ -68,8 +68,6 @@ TypeScript · Python · Knowledge Graphs · AI
 </tr>
 </table>
 
-<div align="center">
-
 <ins>**PROFESSIONAL PROFILE**</ins>
 
 AI & Machine Learning graduate building intelligent software systems across Computer Vision, Generative AI and autonomous technologies.
