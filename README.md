@@ -19,35 +19,27 @@ Building intelligent applications that connect AI research with real-world solut
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7B61FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/LLMs-00897B?style=for-the-badge" />
 </div>
 
-
 <br/>
-
 <div align="center">
 
-## CONTRIBUTION ACTIVITY
+<h2>CONTRIBUTION ACTIVITY</h2>
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake Animation"
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake-dark.svg">
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg">
+
+  <img alt="Contribution Snake"
     src="https://raw.githubusercontent.com/Adhwaide/Adhwaide/output/github-snake.svg"
-    width="100%"
-  />
+    width="100%">
 </picture>
 
 </div>
-
 <br/>
 
 <ins> FEATURED PROJECTS </ins>
-
 <table>
 <tr>
 <td width="33%" valign="top">
