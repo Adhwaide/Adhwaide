@@ -137,7 +137,7 @@ AI & Machine Learning graduate building intelligent software systems across Comp
 
 
 </div>
-<div align="center">
+<div align="left">
 
 <img src="https://github-stats-extended.vercel.app/api?username=Adhwaide&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
 
