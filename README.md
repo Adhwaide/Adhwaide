@@ -80,29 +80,30 @@ Core interests: AI Engineering · LLMs · RAG · Computer Vision · AI Agents ·
 
 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" />
-</p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sql" /> </p>
 
 Frameworks & Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" />
-</p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,git,github" /> </p>
 
 AI & Machine Learning
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />   <img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square" />   <img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square" />   <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />   <img src="https://img.shields.io/badge/RAG-00897B?style=flat-square" />   <img src="https://img.shields.io/badge/AI%20Agents-333333?style=flat-square" />   <img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square" /> </p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />   <img src="https://img.shields.io/badge/YOLOv8-111111?style=flat-square" />   <img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=flat-square" />   <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />   <img src="https://img.shields.io/badge/RAG-00897B?style=flat-square" />   <img src="https://img.shields.io/badge/AI%20Agents-333333?style=flat-square" />   <img src="https://img.shields.io/badge/Knowledge%20Graphs-0077B5?style=flat-square" /> </p>
 
 Development Tools
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=vscode,linux,windows,git,github" /> </p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=vscode,linux,windows,git,github" /> </p>
 
 <ins>CURRENTLY EXPLORING</ins>
 
-<table align="center">   <tr>     <td align="center"><strong>AI ENGINEERING</strong></td>     <td align="center"><strong>GENERATIVE AI</strong></td>     <td align="center"><strong>COMPUTER VISION</strong></td>   </tr>   <tr>     <td align="center">Agentic AI<br>Multi-Agent Systems</td>     <td align="center">Advanced RAG<br>LLM Architectures</td>     <td align="center">Real-Time Vision</td>   </tr>   <tr>     <td align="center"><strong>ROBOTICS</strong></td>     <td align="center"><strong>SYSTEM ARCHITECTURE</strong></td>     <td align="center"><strong>INTELLIGENT SYSTEMS</strong></td>   </tr>   <tr>     <td align="center">Autonomous Systems</td>     <td align="center">Scalable AI Applications</td>     <td align="center">AI Workflows</td>   </tr> </table>
+<div align="left">
+
+<table>   <tr>     <td align="center"><strong>AI ENGINEERING</strong></td>     <td align="center"><strong>GENERATIVE AI</strong></td>     <td align="center"><strong>COMPUTER VISION</strong></td>   </tr>   <tr>     <td align="center">Agentic AI<br>Multi-Agent Systems</td>     <td align="center">Advanced RAG<br>LLM Architectures</td>     <td align="center">Real-Time Vision</td>   </tr>   <tr>     <td align="center"><strong>ROBOTICS</strong></td>     <td align="center"><strong>SYSTEM ARCHITECTURE</strong></td>     <td align="center"><strong>INTELLIGENT SYSTEMS</strong></td>   </tr>   <tr>     <td align="center">Autonomous Systems</td>     <td align="center">Scalable AI Applications</td>     <td align="center">AI Workflows</td>   </tr> </table>
+
+</div>
 
 <ins>GITHUB STATISTICS</ins>
+
 
 </div>
 <div align="center">
