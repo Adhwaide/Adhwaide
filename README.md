@@ -20,6 +20,7 @@ Building intelligent applications that connect AI research with real-world solut
 </div>
 
 <br/>
+
 <div align="center">
 
 <h2>CONTRIBUTION ACTIVITY</h2>
@@ -37,9 +38,11 @@ Building intelligent applications that connect AI research with real-world solut
 </picture>
 
 </div>
+
 <br/>
 
 <ins> FEATURED PROJECTS </ins>
+
 <table>
 <tr>
 <td width="33%" valign="top">
